@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>College Event Registration</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="header">
+            <div class="icon">🎓</div>
+            <h1>College Event Registration</h1>
+            <p>Register now and be part of something amazing!</p>
+        </header>
+
+        <main>
+
+            <form id="registrationForm" novalidate>
+
+                <!-- Name -->
+                <div class="form-group">
+
+                    <label for="name">Full Name *</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        required
+                        aria-describedby="nameError"
+                    >
+
+                    <span class="error" id="nameError"></span>
+
+                </div>
+
+                <!-- Email -->
+                <div class="form-group">
+
+                    <label for="email">Email Address *</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="example@gmail.com"
+                        required
+                        aria-describedby="emailError"
+                    >
+
+                    <span class="error" id="emailError"></span>
+
+                </div>
+
+                <!-- Phone -->
+                <div class="form-group">
+
+                    <label for="phone">Phone Number *</label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Enter 10-digit phone number"
+                        maxlength="10"
+                        required
+                        aria-describedby="phoneError"
+                    >
+
+                    <span class="error" id="phoneError"></span>
+
+                </div>
+
+                <!-- Year -->
+                <div class="form-group">
+
+                    <label for="year">Year of Study *</label>
+
+                    <select id="year" name="year" required
+                        aria-describedby="yearError">
+
+                        <option value="">Select your year</option>
+                        <option value="1st Year">1st Year</option>
+                        <option value="2nd Year">2nd Year</option>
+                        <option value="3rd Year">3rd Year</option>
+                        <option value="4th Year">4th Year</option>
+
+                    </select>
+
+                    <span class="error" id="yearError"></span>
+
+                </div>
+
+                <!-- Workshop -->
+                <fieldset class="form-group">
+
+                    <legend>Choose Your Workshop *</legend>
+
+                    <div class="radio-group">
+
+                        <label>
+                            <input type="radio" name="workshop"
+                                value="Web Development">
+                            Web Development
+                        </label>
+
+                        <label>
+                            <input type="radio" name="workshop"
+                                value="Artificial Intelligence">
+                            Artificial Intelligence
+                        </label>
+
+                        <label>
+                            <input type="radio" name="workshop"
+                                value="UI/UX Design">
+                            UI/UX Design
+                        </label>
+
+                    </div>
+
+                    <span class="error" id="workshopError"></span>
+
+                </fieldset>
+
+                <!-- Terms -->
+                <div class="form-group terms">
+
+                    <label for="terms">
+
+                        <input
+                            type="checkbox"
+                            id="terms"
+                            name="terms"
+                            required
+                            aria-describedby="termsError"
+                        >
+
+                        I agree to the terms and conditions.
+
+                    </label>
+
+                    <span class="error" id="termsError"></span>
+
+                </div>
+
+                <!-- Submit -->
+                <button type="submit" class="submit-btn">
+                    Register Now →
+                </button>
+
+                <p class="required-note">
+                    * Required fields
+                </p>
+
+            </form>
+
+            <!-- Success Message -->
+
+            <section id="successMessage"
+                class="success-message"
+                aria-live="polite"
+                tabindex="-1"
+                hidden>
+
+                <div class="success-icon">✓</div>
+
+                <h2>Registration Successful!</h2>
+
+                <p>Your event registration has been completed.</p>
+
+                <div id="summary" class="summary"></div>
+
+                <button type="button" id="resetBtn">
+                    Register Another Participant
+                </button>
+
+            </section>
+
+        </main>
+
+        <footer>
+            <p>© 2026 College Event Registration | All Rights Reserved</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
